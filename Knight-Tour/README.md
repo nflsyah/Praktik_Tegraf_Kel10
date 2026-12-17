@@ -25,7 +25,9 @@ Program untuk mencari rute langkah kuda catur pada papan berukuran `1x1` hingga 
 ## Demo
 
 - Open Tour
-<video controls src="Demo_open.webm" title="Title"></video>
+  <br>
+  <video controls src="Open.mp4" title="<video controls src="Demo_open.webm" title="Title"></video>"></video>
 
 - Closed Tour
-<video controls src="Demo_closed.webm" title="Title"></video>
+  <br>
+  <video controls src="Close.mp4" title="<video controls src="Demo_closed.webm" title="Title"></video>"></video>
