@@ -18,6 +18,8 @@ Program untuk mencari rute langkah kuda catur pada papan berukuran `1x1` hingga 
 - Pemilihan ukuran papan (`1` hingga `20` baris dan kolom)
 - Pilihan jenis tour (`Open` / `Closed`)
 - Klik langsung kotak pada papan untuk menentukan posisi awal
+
+
 - Sakelar untuk menampilkan atau menyembunyikan **Garis rute** dan **Nomor langkah**
 - Kontrol animasi: `Awal`, `Mundur`, `Putar`/`Jeda`, `Maju`, `Akhir`, penggeser langkah, dan pengatur **Kecepatan**
 - Pintasan papan ketik: `Panah Kiri` (mundur), `Panah Kanan` (maju), dan `Spasi` (putar/jeda)
@@ -25,9 +27,10 @@ Program untuk mencari rute langkah kuda catur pada papan berukuran `1x1` hingga 
 ## Demo
 
 - Open Tour
-  <br>
-  <video controls src="Open.mp4" title="<video controls src="Demo_open.webm" title="Title"></video>"></video>
 
-- Closed Tour
-  <br>
-  <video controls src="Close.mp4" title="<video controls src="Demo_closed.webm" title="Title"></video>"></video>
+https://github.com/user-attachments/assets/2c6bfdec-5b7e-4ca4-b92f-2e646c2097f1
+
+- Close Tour
+
+https://github.com/user-attachments/assets/cb80be3e-368b-494f-8e6f-bf9ae45f8548
+
